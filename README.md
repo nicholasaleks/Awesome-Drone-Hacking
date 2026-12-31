@@ -258,6 +258,7 @@
 * [MAVSploit](https://github.com/Rud3m/MavSploit) - Pentesting toolkit designed specifically for identifying and exploiting vulnerabilities within the MavLink communication protocol.
 * [MAVLink Wireshark PLugin](https://mavlink.io/en/guide/wireshark.html) - Parsing MAVLink Messages in Wireshark.
 * [aztarna](https://github.com/aliasrobotics/aztarna) - ROS Footprinting Tool.
+* [Hudhud](https://github.com/farsecpk/hudhud) - Defensive flight-log analyzer that looks for rogue, replayed and unsigned MAVLink commands, GPS spoofing and jamming in PX4, ArduPilot and MAVLink logs.
 
 ## 💽 Autopilot Firmware
 * [ArduPilot](https://ardupilot.org/) - Trusted, versatile, and open source autopilot system supporting many vehicle types.
